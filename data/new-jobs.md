@@ -1,34 +1,43 @@
-Nisy asa vaovao 11 hita:
+Nisy asa vaovao 14 hita:
 
-- **Senior Project Manager, IT** (RemoteOK, mifanaraka amin'ny "website")
-  https://remoteOK.com/remote-jobs/remote-senior-project-manager-it-alimentiv-1138453
+- **WeVote: Financial Controller 1** (We Work Remotely: Remote jobs in design, programming, marketing and more, mifanaraka amin'ny "website")
+  https://weworkremotely.com/remote-jobs/wevote-financial-controller-1
 
-- **Retail & E-Commerce Coordinator** (RemoteOK, mifanaraka amin'ny "website")
-  https://remoteOK.com/remote-jobs/remote-retail-e-commerce-coordinator-crossfit-1138446
+- **OKX: Social & Motion Brand Designer** (We Work Remotely: Design Jobs, mifanaraka amin'ny "website")
+  https://weworkremotely.com/remote-jobs/okx-social-motion-brand-designer
 
-- **AI Product Marketing Lead** (RemoteOK, mifanaraka amin'ny "website")
-  https://remoteOK.com/remote-jobs/remote-ai-product-marketing-lead-nielseniq-1138444
+- **Software Development Engineer 3** (RemoteOK, mifanaraka amin'ny "website")
+  https://remoteOK.com/remote-jobs/remote-software-development-engineer-3-twilio-1138500
 
-- **Senior Full Stack Software Engineer â Java & GCP** (RemoteOK, mifanaraka amin'ny "frontend")
-  https://remoteOK.com/remote-jobs/remote-senior-full-stack-software-engineer-java-gcp-ontrac-solutions-1138442
+- **Senior Mainframe Systems Programmer - Network** (RemoteOK, mifanaraka amin'ny "website")
+  https://remoteOK.com/remote-jobs/remote-senior-mainframe-systems-programmer-network-ensono-1138498
 
-- **Middle/Senior SMM Manager (Scriptwriter)** (RemoteOK, mifanaraka amin'ny "video editor")
-  https://remoteOK.com/remote-jobs/remote-middle-senior-smm-manager-scriptwriter-genesis-1138441
+- **Senior AI Engineer - Grafana AI/ML | Germany | Remote** (RemoteOK, mifanaraka amin'ny "backend")
+  https://remoteOK.com/remote-jobs/remote-senior-ai-engineer-grafana-ai-ml-germany-remote-grafana-labs-1138496
 
-- **Regional Marketing Communications Manager â GCC** (RemoteOK, mifanaraka amin'ny "website")
-  https://remoteOK.com/remote-jobs/remote-regional-marketing-communications-manager-gcc-pulse-id-1138439
+- **Staff Software Engineer** (RemoteOK, mifanaraka amin'ny "frontend")
+  https://remoteOK.com/remote-jobs/remote-staff-software-engineer-freenome-1138495
 
-- **Cyber Support Analyst** (RemoteOK, mifanaraka amin'ny "website")
-  https://remoteOK.com/remote-jobs/remote-cyber-support-analyst-spirit-omega-inc-1138429
+- **Senior iOS Engineer, Core Engagement** (RemoteOK, mifanaraka amin'ny "react")
+  https://remoteOK.com/remote-jobs/remote-senior-ios-engineer-core-engagement-raya-1138483
 
-- **Software Engineer,  Financial Operations Engineering** (RemoteOK, mifanaraka amin'ny "backend")
-  https://remoteOK.com/remote-jobs/remote-software-engineer-financial-operations-engineering-warner-music-group-1138423
+- **Senior Vice President, Client Success & Implementation** (RemoteOK, mifanaraka amin'ny "react")
+  https://remoteOK.com/remote-jobs/remote-senior-vice-president-client-success-implementation-peoplegrove-1138478
 
-- **Engagement Manager, Medicaid Analytics** (RemoteOK, mifanaraka amin'ny "website")
-  https://remoteOK.com/remote-jobs/remote-engagement-manager-medicaid-analytics-arcadia-1138420
+- **Freelance AV QC Technician** (RemoteOK, mifanaraka amin'ny "premiere pro")
+  https://remoteOK.com/remote-jobs/remote-freelance-av-qc-technician-wordbank-1138477
 
-- **Manager, Customer Success & Retention** (RemoteOK, mifanaraka amin'ny "website")
-  https://remoteOK.com/remote-jobs/remote-manager-customer-success-retention-localize-1138413
+- **Staff Technical Account Manager** (RemoteOK, mifanaraka amin'ny "website")
+  https://remoteOK.com/remote-jobs/remote-staff-technical-account-manager-twilio-1138463
 
-- **Staff Product Designer, Design Systems** (RemoteOK, mifanaraka amin'ny "react")
-  https://remoteOK.com/remote-jobs/remote-staff-product-designer-design-systems-luxury-presence-1138411
+- **Technical Account Manager** (RemoteOK, mifanaraka amin'ny "website")
+  https://remoteOK.com/remote-jobs/remote-technical-account-manager-twilio-1138462
+
+- **Technical Account Manager 3** (RemoteOK, mifanaraka amin'ny "website")
+  https://remoteOK.com/remote-jobs/remote-technical-account-manager-3-twilio-1138460
+
+- **Senior Customer Success Manager** (RemoteOK, mifanaraka amin'ny "website")
+  https://remoteOK.com/remote-jobs/remote-senior-customer-success-manager-pantheon-systems-inc-1138458
+
+- **Senior Revenue Operations Manager - Customer Success** (RemoteOK, mifanaraka amin'ny "website")
+  https://remoteOK.com/remote-jobs/remote-senior-revenue-operations-manager-customer-success-pantheon-systems-inc-1138457
