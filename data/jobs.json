@@ -1,5 +1,29 @@
 [
   {
+    "title": "Implementation Engineer - Contract",
+    "link": "https://remoteOK.com/remote-jobs/remote-implementation-engineer-contract-intermedia-1138670",
+    "source": "RemoteOK",
+    "date": "2026-12-06T12:40:08+00:00",
+    "matchedKeyword": "backend",
+    "foundAt": "2026-12-07T14:03:40.510Z"
+  },
+  {
+    "title": "Staff Software Engineer",
+    "link": "https://remoteOK.com/remote-jobs/remote-staff-software-engineer-aecom-1138655",
+    "source": "RemoteOK",
+    "date": "2026-12-06T08:00:05+00:00",
+    "matchedKeyword": "front-end",
+    "foundAt": "2026-12-07T14:03:40.511Z"
+  },
+  {
+    "title": "Specifications Writer - EV Construction (Anticipated Opening)",
+    "link": "https://remoteOK.com/remote-jobs/remote-specifications-writer-ev-construction-anticipated-opening-turner-townsend-1138652",
+    "source": "RemoteOK",
+    "date": "2026-12-06T07:00:03+00:00",
+    "matchedKeyword": "website",
+    "foundAt": "2026-12-07T14:03:40.511Z"
+  },
+  {
     "title": "Pinterest: Sr. UX Engineer",
     "link": "https://weworkremotely.com/remote-jobs/pinterest-sr-ux-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
     "source": "We Work Remotely: Design Jobs",
@@ -22,6 +46,14 @@
     "date": "2026-12-06T06:02:11.000Z",
     "matchedKeyword": "front-end",
     "foundAt": "2026-12-06T13:51:40.016Z"
+  },
+  {
+    "title": "Solutions Architect, Onchain Compliance - EMEA",
+    "link": "https://remoteOK.com/remote-jobs/remote-solutions-architect-onchain-compliance-emea-trm-labs-1138647",
+    "source": "RemoteOK",
+    "date": "2026-12-06T05:20:03+00:00",
+    "matchedKeyword": "typescript",
+    "foundAt": "2026-12-07T14:03:40.512Z"
   },
   {
     "title": "Staff AI Engineer - Grafana AI/ML | Germany | Remote",
@@ -3966,37 +3998,5 @@
     "date": "2026-08-13T02:09:24+00:00",
     "matchedKeyword": "javascript",
     "foundAt": "2026-08-15T08:36:27.997Z"
-  },
-  {
-    "title": "Webflow: Staff Brand Designer",
-    "link": "https://weworkremotely.com/remote-jobs/webflow-staff-brand-designer",
-    "source": "We Work Remotely: Design Jobs",
-    "date": "2026-08-12T23:41:10.000Z",
-    "matchedKeyword": "website",
-    "foundAt": "2026-08-13T00:09:05.738Z"
-  },
-  {
-    "title": "Technician",
-    "link": "https://remoteOK.com/remote-jobs/remote-technician-the-security-centre-limited-1136590",
-    "source": "RemoteOK",
-    "date": "2026-08-12T21:35:51+00:00",
-    "matchedKeyword": "react",
-    "foundAt": "2026-08-13T22:20:23.106Z"
-  },
-  {
-    "title": "Toptal: Python Backend Development Talent with RAG and Agentic AI Experience",
-    "link": "https://weworkremotely.com/remote-jobs/toptal-python-backend-development-talent-with-rag-and-agentic-ai-experience",
-    "source": "We Work Remotely: Remote jobs in design, programming, marketing and more",
-    "date": "2026-08-12T18:38:32.000Z",
-    "matchedKeyword": "backend",
-    "foundAt": "2026-08-31T05:01:47.531Z"
-  },
-  {
-    "title": "Valet Driver",
-    "link": "https://remoteOK.com/remote-jobs/remote-valet-driver-marina-bay-sands-1136920",
-    "source": "RemoteOK",
-    "date": "2026-08-12T14:27:06+00:00",
-    "matchedKeyword": "react",
-    "foundAt": "2026-08-17T23:28:10.350Z"
   }
 ]
