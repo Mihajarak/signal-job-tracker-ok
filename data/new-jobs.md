@@ -1,13 +1,19 @@
-Nisy asa vaovao 4 hita:
+Nisy asa vaovao 6 hita:
 
-- **Implementation Engineer - Contract** (RemoteOK, mifanaraka amin'ny "backend")
-  https://remoteOK.com/remote-jobs/remote-implementation-engineer-contract-intermedia-1138670
+- **Lightbox Animation: Render Wrangler** (We Work Remotely: Remote jobs in design, programming, marketing and more, mifanaraka amin'ny "react")
+  https://weworkremotely.com/remote-jobs/lightbox-animation-render-wrangler?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs
 
-- **Staff Software Engineer** (RemoteOK, mifanaraka amin'ny "front-end")
-  https://remoteOK.com/remote-jobs/remote-staff-software-engineer-aecom-1138655
+- **Keeper Security: Senior Graphic Designer** (We Work Remotely: Design Jobs, mifanaraka amin'ny "website")
+  https://weworkremotely.com/remote-jobs/keeper-security-senior-graphic-designer?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs
 
-- **Specifications Writer - EV Construction (Anticipated Opening)** (RemoteOK, mifanaraka amin'ny "website")
-  https://remoteOK.com/remote-jobs/remote-specifications-writer-ev-construction-anticipated-opening-turner-townsend-1138652
+- **Specialist, Customer Experience** (RemoteOK, mifanaraka amin'ny "website")
+  https://remoteOK.com/remote-jobs/remote-specialist-customer-experience-zocdoc-1138687
 
-- **Solutions Architect, Onchain Compliance - EMEA** (RemoteOK, mifanaraka amin'ny "typescript")
-  https://remoteOK.com/remote-jobs/remote-solutions-architect-onchain-compliance-emea-trm-labs-1138647
+- **Staff AI Engineer - Grafana AI/ML | Sweden | Remote** (RemoteOK, mifanaraka amin'ny "backend")
+  https://remoteOK.com/remote-jobs/remote-staff-ai-engineer-grafana-ai-ml-sweden-remote-grafana-labs-1138682
+
+- **Software Engineer** (RemoteOK, mifanaraka amin'ny "frontend")
+  https://remoteOK.com/remote-jobs/remote-software-engineer-bhg-financial-1138680
+
+- **Staff DevOps Engineer** (RemoteOK, mifanaraka amin'ny "backend")
+  https://remoteOK.com/remote-jobs/remote-staff-devops-engineer-prophetx-1138675
