@@ -1,16 +1,22 @@
-Nisy asa vaovao 5 hita:
+Nisy asa vaovao 7 hita:
 
-- **G-P: Software Engineer II** (We Work Remotely: Remote jobs in design, programming, marketing and more, mifanaraka amin'ny "react")
-  https://weworkremotely.com/remote-jobs/g-p-software-engineer-ii?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs
+- **Product Manager, Healthcare Platforms & Integrations** (RemoteOK, mifanaraka amin'ny "backend")
+  https://remoteOK.com/remote-jobs/remote-product-manager-healthcare-platforms-integrations-experian-1138767
 
-- **Regional Partner Manager â Reseller, AMER** (RemoteOK, mifanaraka amin'ny "website")
-  https://remoteOK.com/remote-jobs/remote-regional-partner-manager-reseller-amer-lastpass-1138737
+- **Cloud Engineer - Remote - US** (RemoteOK, mifanaraka amin'ny "website")
+  https://remoteOK.com/remote-jobs/remote-cloud-engineer-remote-us-valsoft-corporation-1138763
 
-- **Technical Support Expert 2** (RemoteOK, mifanaraka amin'ny "website")
-  https://remoteOK.com/remote-jobs/remote-technical-support-expert-2-twilio-1138732
+- **Platform Software Engineer - Staff/Principal** (RemoteOK, mifanaraka amin'ny "backend")
+  https://remoteOK.com/remote-jobs/remote-platform-software-engineer-staff-principal-seeq-1138762
 
-- **Sales and Marketing Manager** (RemoteOK, mifanaraka amin'ny "website")
-  https://remoteOK.com/remote-jobs/remote-sales-and-marketing-manager-valsoft-corporation-1138729
+- **Team Lead, DevOps Engineer (Unite Services)** (RemoteOK, mifanaraka amin'ny "backend")
+  https://remoteOK.com/remote-jobs/remote-team-lead-devops-engineer-unite-services-intermedia-1138758
 
-- **Full Stack Java Engineer** (RemoteOK, mifanaraka amin'ny "frontend")
-  https://remoteOK.com/remote-jobs/remote-full-stack-java-engineer-miratech-1138728
+- **Engineering Manager â Backend** (RemoteOK, mifanaraka amin'ny "backend")
+  https://remoteOK.com/remote-jobs/remote-engineering-manager-backend-jitterbit-1138748
+
+- **Architect, Software Engineering** (RemoteOK, mifanaraka amin'ny "website")
+  https://remoteOK.com/remote-jobs/remote-architect-software-engineering-twilio-1138742
+
+- **Staff, Software Engineer (L4)** (RemoteOK, mifanaraka amin'ny "website")
+  https://remoteOK.com/remote-jobs/remote-staff-software-engineer-l4-twilio-1138740
