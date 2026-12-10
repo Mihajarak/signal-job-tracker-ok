@@ -1,22 +1,25 @@
-Nisy asa vaovao 7 hita:
+Nisy asa vaovao 8 hita:
 
-- **Product Manager, Healthcare Platforms & Integrations** (RemoteOK, mifanaraka amin'ny "backend")
-  https://remoteOK.com/remote-jobs/remote-product-manager-healthcare-platforms-integrations-experian-1138767
+- **Cato Networks: NOC Engineer** (We Work Remotely: Remote jobs in design, programming, marketing and more, mifanaraka amin'ny "react")
+  https://weworkremotely.com/remote-jobs/cato-networks-noc-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs
 
-- **Cloud Engineer - Remote - US** (RemoteOK, mifanaraka amin'ny "website")
-  https://remoteOK.com/remote-jobs/remote-cloud-engineer-remote-us-valsoft-corporation-1138763
+- **Marketing Demand Generation Manager, UK/Poland** (RemoteOK, mifanaraka amin'ny "website")
+  https://remoteOK.com/remote-jobs/remote-marketing-demand-generation-manager-uk-poland-loadsmart-1138793
 
-- **Platform Software Engineer - Staff/Principal** (RemoteOK, mifanaraka amin'ny "backend")
-  https://remoteOK.com/remote-jobs/remote-platform-software-engineer-staff-principal-seeq-1138762
+- **Senior Product Marketing Manager** (RemoteOK, mifanaraka amin'ny "website")
+  https://remoteOK.com/remote-jobs/remote-senior-product-marketing-manager-revinate-1138792
 
-- **Team Lead, DevOps Engineer (Unite Services)** (RemoteOK, mifanaraka amin'ny "backend")
-  https://remoteOK.com/remote-jobs/remote-team-lead-devops-engineer-unite-services-intermedia-1138758
+- **Partnerships Manager** (RemoteOK, mifanaraka amin'ny "react")
+  https://remoteOK.com/remote-jobs/remote-partnerships-manager-deblock-1138786
 
-- **Engineering Manager â Backend** (RemoteOK, mifanaraka amin'ny "backend")
-  https://remoteOK.com/remote-jobs/remote-engineering-manager-backend-jitterbit-1138748
+- **Head of Design Growth** (RemoteOK, mifanaraka amin'ny "website")
+  https://remoteOK.com/remote-jobs/remote-head-of-design-growth-owner-com-1138785
 
-- **Architect, Software Engineering** (RemoteOK, mifanaraka amin'ny "website")
-  https://remoteOK.com/remote-jobs/remote-architect-software-engineering-twilio-1138742
+- **Account Manager, Local Lead Generation** (RemoteOK, mifanaraka amin'ny "react")
+  https://remoteOK.com/remote-jobs/remote-account-manager-local-lead-generation-bad-marketing-1138775
 
-- **Staff, Software Engineer (L4)** (RemoteOK, mifanaraka amin'ny "website")
-  https://remoteOK.com/remote-jobs/remote-staff-software-engineer-l4-twilio-1138740
+- **Telugu Localization Translator (Localization)** (RemoteOK, mifanaraka amin'ny "copywriting")
+  https://remoteOK.com/remote-jobs/remote-telugu-localization-translator-localization-duolingo-1138774
+
+- **Marketing Demand Generation Manager, Europe** (RemoteOK, mifanaraka amin'ny "website")
+  https://remoteOK.com/remote-jobs/remote-marketing-demand-generation-manager-europe-loadsmart-1138768
