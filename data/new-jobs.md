@@ -1,25 +1,16 @@
-Nisy asa vaovao 8 hita:
+Nisy asa vaovao 5 hita:
 
-- **Cato Networks: NOC Engineer** (We Work Remotely: Remote jobs in design, programming, marketing and more, mifanaraka amin'ny "react")
-  https://weworkremotely.com/remote-jobs/cato-networks-noc-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs
+- **Senior Detection Engineer** (RemoteOK, mifanaraka amin'ny "react")
+  https://remoteOK.com/remote-jobs/remote-senior-detection-engineer-graylog-1138820
 
-- **Marketing Demand Generation Manager, UK/Poland** (RemoteOK, mifanaraka amin'ny "website")
-  https://remoteOK.com/remote-jobs/remote-marketing-demand-generation-manager-uk-poland-loadsmart-1138793
+- **Senior Product Engineer** (RemoteOK, mifanaraka amin'ny "typescript")
+  https://remoteOK.com/remote-jobs/remote-senior-product-engineer-shortcut-1138819
 
-- **Senior Product Marketing Manager** (RemoteOK, mifanaraka amin'ny "website")
-  https://remoteOK.com/remote-jobs/remote-senior-product-marketing-manager-revinate-1138792
+- **SEO Content Manager (Contract)** (RemoteOK, mifanaraka amin'ny "website")
+  https://remoteOK.com/remote-jobs/remote-seo-content-manager-contract-healthy-gamer-1138818
 
-- **Partnerships Manager** (RemoteOK, mifanaraka amin'ny "react")
-  https://remoteOK.com/remote-jobs/remote-partnerships-manager-deblock-1138786
+- **Program Specialist II** (RemoteOK, mifanaraka amin'ny "website")
+  https://remoteOK.com/remote-jobs/remote-program-specialist-ii-eversana-1138814
 
-- **Head of Design Growth** (RemoteOK, mifanaraka amin'ny "website")
-  https://remoteOK.com/remote-jobs/remote-head-of-design-growth-owner-com-1138785
-
-- **Account Manager, Local Lead Generation** (RemoteOK, mifanaraka amin'ny "react")
-  https://remoteOK.com/remote-jobs/remote-account-manager-local-lead-generation-bad-marketing-1138775
-
-- **Telugu Localization Translator (Localization)** (RemoteOK, mifanaraka amin'ny "copywriting")
-  https://remoteOK.com/remote-jobs/remote-telugu-localization-translator-localization-duolingo-1138774
-
-- **Marketing Demand Generation Manager, Europe** (RemoteOK, mifanaraka amin'ny "website")
-  https://remoteOK.com/remote-jobs/remote-marketing-demand-generation-manager-europe-loadsmart-1138768
+- **AI Research Engineer (Multi-Modal Agents)** (RemoteOK, mifanaraka amin'ny "website")
+  https://remoteOK.com/remote-jobs/remote-ai-research-engineer-multi-modal-agents-tether-operations-limited-1138810
