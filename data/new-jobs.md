@@ -1,16 +1,22 @@
-Nisy asa vaovao 5 hita:
+Nisy asa vaovao 7 hita:
 
-- **Senior Detection Engineer** (RemoteOK, mifanaraka amin'ny "react")
-  https://remoteOK.com/remote-jobs/remote-senior-detection-engineer-graylog-1138820
+- **Greenlight: Senior Product Designer** (We Work Remotely: Design Jobs, mifanaraka amin'ny "mobile app")
+  https://weworkremotely.com/remote-jobs/greenlight-senior-product-designer?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs
 
-- **Senior Product Engineer** (RemoteOK, mifanaraka amin'ny "typescript")
-  https://remoteOK.com/remote-jobs/remote-senior-product-engineer-shortcut-1138819
+- **Business Operations & Admin Coordinator** (RemoteOK, mifanaraka amin'ny "content writing")
+  https://remoteOK.com/remote-jobs/remote-business-operations-admin-coordinator-d2b-1138848
 
-- **SEO Content Manager (Contract)** (RemoteOK, mifanaraka amin'ny "website")
-  https://remoteOK.com/remote-jobs/remote-seo-content-manager-contract-healthy-gamer-1138818
+- **Senior Security AI Solutions Engineer** (RemoteOK, mifanaraka amin'ny "website")
+  https://remoteOK.com/remote-jobs/remote-senior-security-ai-solutions-engineer-the-nielsen-company-1138844
 
-- **Program Specialist II** (RemoteOK, mifanaraka amin'ny "website")
-  https://remoteOK.com/remote-jobs/remote-program-specialist-ii-eversana-1138814
+- **Sr. Financial Analyst** (RemoteOK, mifanaraka amin'ny "website")
+  https://remoteOK.com/remote-jobs/remote-sr-financial-analyst-eversana-1138843
 
-- **AI Research Engineer (Multi-Modal Agents)** (RemoteOK, mifanaraka amin'ny "website")
-  https://remoteOK.com/remote-jobs/remote-ai-research-engineer-multi-modal-agents-tether-operations-limited-1138810
+- **Sales Development Representative | NYC or Boston | Remote** (RemoteOK, mifanaraka amin'ny "react")
+  https://remoteOK.com/remote-jobs/remote-sales-development-representative-nyc-or-boston-remote-grafana-labs-1138836
+
+- **Marketing Lead - US** (RemoteOK, mifanaraka amin'ny "mobile app")
+  https://remoteOK.com/remote-jobs/remote-marketing-lead-us-airalo-1138827
+
+- **Amazon Marketplace Manager** (RemoteOK, mifanaraka amin'ny "react")
+  https://remoteOK.com/remote-jobs/remote-amazon-marketplace-manager-hadley-designs-1138828
