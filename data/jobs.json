@@ -1,11 +1,27 @@
 [
   {
+    "title": "Copywriter",
+    "link": "https://remoteOK.com/remote-jobs/remote-copywriter-gravity-global-1138856",
+    "source": "RemoteOK",
+    "date": "2026-12-10T21:20:20+00:00",
+    "matchedKeyword": "copywriting",
+    "foundAt": "2026-12-12T04:01:51.045Z"
+  },
+  {
     "title": "Greenlight: Senior Product Designer",
     "link": "https://weworkremotely.com/remote-jobs/greenlight-senior-product-designer?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
     "source": "We Work Remotely: Design Jobs",
     "date": "2026-12-10T20:20:23.000Z",
     "matchedKeyword": "mobile app",
     "foundAt": "2026-12-11T10:34:00.092Z"
+  },
+  {
+    "title": "Senior Design Engineer",
+    "link": "https://remoteOK.com/remote-jobs/remote-senior-design-engineer-coder-technologies-inc-1138851",
+    "source": "RemoteOK",
+    "date": "2026-12-10T15:20:17+00:00",
+    "matchedKeyword": "frontend",
+    "foundAt": "2026-12-12T04:01:51.046Z"
   },
   {
     "title": "Business Operations & Admin Coordinator",
@@ -1872,6 +1888,14 @@
     "foundAt": "2026-11-20T17:56:59.496Z"
   },
   {
+    "title": "Airbnb: Engineering Manager, External Search & AI Optimization",
+    "link": "https://weworkremotely.com/remote-jobs/airbnb-engineering-manager-external-search-ai-optimization?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+    "source": "We Work Remotely: Remote jobs in design, programming, marketing and more",
+    "date": "2026-11-19T06:01:00.000Z",
+    "matchedKeyword": "frontend",
+    "foundAt": "2026-12-12T04:01:51.037Z"
+  },
+  {
     "title": "Software Engineer AI Coding Tasks",
     "link": "https://remoteOK.com/remote-jobs/remote-software-engineer-ai-coding-tasks-askable-1137808",
     "source": "RemoteOK",
@@ -1926,6 +1950,30 @@
     "date": "2026-11-18T11:31:38.000Z",
     "matchedKeyword": "react",
     "foundAt": "2026-11-18T19:19:10.735Z"
+  },
+  {
+    "title": "Intelligent Technical Solutions: Network Administrator (Remote)",
+    "link": "https://weworkremotely.com/remote-jobs/intelligent-technical-solutions-network-administrator-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+    "source": "We Work Remotely: Remote jobs in design, programming, marketing and more",
+    "date": "2026-11-18T11:31:34.000Z",
+    "matchedKeyword": "react",
+    "foundAt": "2026-12-12T04:01:51.037Z"
+  },
+  {
+    "title": "Volga Partners: AI/ML Engineer - Production AI & LLM Systems (India)",
+    "link": "https://weworkremotely.com/remote-jobs/volga-partners-ai-ml-engineer-production-ai-llm-systems-india?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+    "source": "We Work Remotely: Remote jobs in design, programming, marketing and more",
+    "date": "2026-11-18T11:31:31.000Z",
+    "matchedKeyword": "backend",
+    "foundAt": "2026-12-12T04:01:51.037Z"
+  },
+  {
+    "title": "ProArch: Senior ServiceNow Developer",
+    "link": "https://weworkremotely.com/remote-jobs/proarch-senior-servicenow-developer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+    "source": "We Work Remotely: Remote jobs in design, programming, marketing and more",
+    "date": "2026-11-18T11:31:21.000Z",
+    "matchedKeyword": "javascript",
+    "foundAt": "2026-12-12T04:01:51.038Z"
   },
   {
     "title": "Cato Networks: NOC Engineer",
@@ -3950,53 +3998,5 @@
     "date": "2026-08-18T20:33:08.000Z",
     "matchedKeyword": "website",
     "foundAt": "2026-09-13T10:32:44.874Z"
-  },
-  {
-    "title": "Confluent: Senior Product Manager, Cluster Linking",
-    "link": "https://weworkremotely.com/remote-jobs/confluent-senior-product-manager-cluster-linking",
-    "source": "We Work Remotely: Remote jobs in design, programming, marketing and more",
-    "date": "2026-08-18T20:33:08.000Z",
-    "matchedKeyword": "react",
-    "foundAt": "2026-09-11T14:17:55.988Z"
-  },
-  {
-    "title": "Aker Systems: Principal Software Engineer - Product team",
-    "link": "https://weworkremotely.com/remote-jobs/aker-systems-principal-software-engineer-product-team",
-    "source": "We Work Remotely: Remote jobs in design, programming, marketing and more",
-    "date": "2026-08-18T20:32:37.000Z",
-    "matchedKeyword": "front-end",
-    "foundAt": "2026-09-10T16:37:32.653Z"
-  },
-  {
-    "title": "Happyco: Senior Product Designer, Mobile Experience",
-    "link": "https://weworkremotely.com/remote-jobs/happyco-senior-product-designer-mobile-experience",
-    "source": "We Work Remotely: Remote jobs in design, programming, marketing and more",
-    "date": "2026-08-18T20:32:33.000Z",
-    "matchedKeyword": "flutter",
-    "foundAt": "2026-09-10T16:37:32.653Z"
-  },
-  {
-    "title": "Zeta Global: Senior Product Designer, AI",
-    "link": "https://weworkremotely.com/remote-jobs/zeta-global-senior-product-designer-ai",
-    "source": "We Work Remotely: Remote jobs in design, programming, marketing and more",
-    "date": "2026-08-18T20:32:19.000Z",
-    "matchedKeyword": "frontend",
-    "foundAt": "2026-09-08T10:01:16.392Z"
-  },
-  {
-    "title": "Zeta Global: Senior Product Designer, Agentic AI Applications",
-    "link": "https://weworkremotely.com/remote-jobs/zeta-global-senior-product-designer-agentic-ai-applications",
-    "source": "We Work Remotely: Remote jobs in design, programming, marketing and more",
-    "date": "2026-08-18T20:32:19.000Z",
-    "matchedKeyword": "frontend",
-    "foundAt": "2026-09-08T10:01:16.392Z"
-  },
-  {
-    "title": "Charisma-tec: Junior DevOps Engineer (CI/CD & Developer Tooling) remote (m/f/d)",
-    "link": "https://weworkremotely.com/remote-jobs/charisma-tec-junior-devops-engineer-ci-cd-developer-tooling-remote-m-f-d",
-    "source": "We Work Remotely: Remote jobs in design, programming, marketing and more",
-    "date": "2026-08-18T20:31:54.000Z",
-    "matchedKeyword": "node.js",
-    "foundAt": "2026-09-06T16:24:09.831Z"
   }
 ]
