@@ -1,19 +1,19 @@
 Nisy asa vaovao 6 hita:
 
-- **Airbnb: Engineering Manager, External Search & AI Optimization** (We Work Remotely: Remote jobs in design, programming, marketing and more, mifanaraka amin'ny "frontend")
-  https://weworkremotely.com/remote-jobs/airbnb-engineering-manager-external-search-ai-optimization?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs
+- **Anthropic: Product Designer, Growth** (We Work Remotely: Design Jobs, mifanaraka amin'ny "front-end")
+  https://weworkremotely.com/remote-jobs/anthropic-product-designer-growth?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs
 
-- **Intelligent Technical Solutions: Network Administrator (Remote)** (We Work Remotely: Remote jobs in design, programming, marketing and more, mifanaraka amin'ny "react")
-  https://weworkremotely.com/remote-jobs/intelligent-technical-solutions-network-administrator-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs
+- **Senior Software Engineer (Backend, C#/.NET)** (RemoteOK, mifanaraka amin'ny "frontend")
+  https://remoteOK.com/remote-jobs/remote-senior-software-engineer-backend-c-net-climavision-1138880
 
-- **Volga Partners: AI/ML Engineer - Production AI & LLM Systems (India)** (We Work Remotely: Remote jobs in design, programming, marketing and more, mifanaraka amin'ny "backend")
-  https://weworkremotely.com/remote-jobs/volga-partners-ai-ml-engineer-production-ai-llm-systems-india?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs
+- **Enterprise Account Executive - US** (RemoteOK, mifanaraka amin'ny "website")
+  https://remoteOK.com/remote-jobs/remote-enterprise-account-executive-us-appzen-1138877
 
-- **ProArch: Senior ServiceNow Developer** (We Work Remotely: Remote jobs in design, programming, marketing and more, mifanaraka amin'ny "javascript")
-  https://weworkremotely.com/remote-jobs/proarch-senior-servicenow-developer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs
+- **Client Success Engineer** (RemoteOK, mifanaraka amin'ny "javascript")
+  https://remoteOK.com/remote-jobs/remote-client-success-engineer-lucidworks-1138876
 
-- **Copywriter** (RemoteOK, mifanaraka amin'ny "copywriting")
-  https://remoteOK.com/remote-jobs/remote-copywriter-gravity-global-1138856
+- **Senior Brand Manager** (RemoteOK, mifanaraka amin'ny "website")
+  https://remoteOK.com/remote-jobs/remote-senior-brand-manager-ergomed-1138870
 
-- **Senior Design Engineer** (RemoteOK, mifanaraka amin'ny "frontend")
-  https://remoteOK.com/remote-jobs/remote-senior-design-engineer-coder-technologies-inc-1138851
+- **Content Marketer** (RemoteOK, mifanaraka amin'ny "website")
+  https://remoteOK.com/remote-jobs/remote-content-marketer-pave-bank-1138869
