@@ -1,19 +1,16 @@
-Nisy asa vaovao 6 hita:
+Nisy asa vaovao 5 hita:
 
-- **Anthropic: Product Designer, Growth** (We Work Remotely: Design Jobs, mifanaraka amin'ny "front-end")
-  https://weworkremotely.com/remote-jobs/anthropic-product-designer-growth?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs
+- **Staff Software Engineer, Blockchain** (RemoteOK, mifanaraka amin'ny "website")
+  https://remoteOK.com/remote-jobs/remote-staff-software-engineer-blockchain-paxos-1138896
 
-- **Senior Software Engineer (Backend, C#/.NET)** (RemoteOK, mifanaraka amin'ny "frontend")
-  https://remoteOK.com/remote-jobs/remote-senior-software-engineer-backend-c-net-climavision-1138880
+- **Senior Partner Manager - Alliances (DACH)** (RemoteOK, mifanaraka amin'ny "website")
+  https://remoteOK.com/remote-jobs/remote-senior-partner-manager-alliances-dach-datadog-1138895
 
-- **Enterprise Account Executive - US** (RemoteOK, mifanaraka amin'ny "website")
-  https://remoteOK.com/remote-jobs/remote-enterprise-account-executive-us-appzen-1138877
+- **Principal Partner Manager - Channels (AMER GSI)** (RemoteOK, mifanaraka amin'ny "website")
+  https://remoteOK.com/remote-jobs/remote-principal-partner-manager-channels-amer-gsi-datadog-1138894
 
-- **Client Success Engineer** (RemoteOK, mifanaraka amin'ny "javascript")
-  https://remoteOK.com/remote-jobs/remote-client-success-engineer-lucidworks-1138876
+- **Senior Product Marketing Manager (maternity leave coverage)** (RemoteOK, mifanaraka amin'ny "website")
+  https://remoteOK.com/remote-jobs/remote-senior-product-marketing-manager-maternity-leave-coverage-salsify-1138892
 
-- **Senior Brand Manager** (RemoteOK, mifanaraka amin'ny "website")
-  https://remoteOK.com/remote-jobs/remote-senior-brand-manager-ergomed-1138870
-
-- **Content Marketer** (RemoteOK, mifanaraka amin'ny "website")
-  https://remoteOK.com/remote-jobs/remote-content-marketer-pave-bank-1138869
+- **Executive Business Partner (Executive Assistant)** (RemoteOK, mifanaraka amin'ny "website")
+  https://remoteOK.com/remote-jobs/remote-executive-business-partner-executive-assistant-the-nielsen-company-1138883
