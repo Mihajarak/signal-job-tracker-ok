@@ -1,16 +1,13 @@
-Nisy asa vaovao 5 hita:
+Nisy asa vaovao 4 hita:
 
-- **Lemon.io: Senior React Full-stack Developer** (We Work Remotely: Remote jobs in design, programming, marketing and more, mifanaraka amin'ny "front-end")
-  https://weworkremotely.com/remote-jobs/lemon-io-senior-react-full-stack-developer-8?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs
+- **Staff Backend Engineer, Unified Search and Query API** (RemoteOK, mifanaraka amin'ny "backend")
+  https://remoteOK.com/remote-jobs/remote-staff-backend-engineer-unified-search-and-query-api-gitlab-1138907
 
-- **Armada: Field CTO, AI Factory** (We Work Remotely: Remote jobs in design, programming, marketing and more, mifanaraka amin'ny "front-end")
-  https://weworkremotely.com/remote-jobs/armada-field-cto-ai-factory?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs
+- **Associate Mainframe Systems Programmer - Network** (RemoteOK, mifanaraka amin'ny "website")
+  https://remoteOK.com/remote-jobs/remote-associate-mainframe-systems-programmer-network-ensono-1138906
 
-- **CircleCI: Senior Software Engineer, Query** (We Work Remotely: Remote jobs in design, programming, marketing and more, mifanaraka amin'ny "backend")
-  https://weworkremotely.com/remote-jobs/circleci-senior-software-engineer-query?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs
+- **Senior Backend Engineer, GitLab Orbit** (RemoteOK, mifanaraka amin'ny "backend")
+  https://remoteOK.com/remote-jobs/remote-senior-backend-engineer-gitlab-orbit-gitlab-1138905
 
-- **Checkr: Solutions Architect** (We Work Remotely: Remote jobs in design, programming, marketing and more, mifanaraka amin'ny "website")
-  https://weworkremotely.com/remote-jobs/checkr-solutions-architect?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs
-
-- **Legion: Principal Software Engineer, DevOps** (We Work Remotely: Remote jobs in design, programming, marketing and more, mifanaraka amin'ny "mobile app")
-  https://weworkremotely.com/remote-jobs/legion-principal-software-engineer-devops?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs
+- **Senior IT Systems Engineer** (RemoteOK, mifanaraka amin'ny "website")
+  https://remoteOK.com/remote-jobs/remote-senior-it-systems-engineer-pantheon-systems-inc-1138904
