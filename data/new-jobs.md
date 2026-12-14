@@ -1,16 +1,16 @@
 Nisy asa vaovao 5 hita:
 
-- **Staff Software Engineer, Blockchain** (RemoteOK, mifanaraka amin'ny "website")
-  https://remoteOK.com/remote-jobs/remote-staff-software-engineer-blockchain-paxos-1138896
+- **Lemon.io: Senior React Full-stack Developer** (We Work Remotely: Remote jobs in design, programming, marketing and more, mifanaraka amin'ny "front-end")
+  https://weworkremotely.com/remote-jobs/lemon-io-senior-react-full-stack-developer-8?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs
 
-- **Senior Partner Manager - Alliances (DACH)** (RemoteOK, mifanaraka amin'ny "website")
-  https://remoteOK.com/remote-jobs/remote-senior-partner-manager-alliances-dach-datadog-1138895
+- **Armada: Field CTO, AI Factory** (We Work Remotely: Remote jobs in design, programming, marketing and more, mifanaraka amin'ny "front-end")
+  https://weworkremotely.com/remote-jobs/armada-field-cto-ai-factory?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs
 
-- **Principal Partner Manager - Channels (AMER GSI)** (RemoteOK, mifanaraka amin'ny "website")
-  https://remoteOK.com/remote-jobs/remote-principal-partner-manager-channels-amer-gsi-datadog-1138894
+- **CircleCI: Senior Software Engineer, Query** (We Work Remotely: Remote jobs in design, programming, marketing and more, mifanaraka amin'ny "backend")
+  https://weworkremotely.com/remote-jobs/circleci-senior-software-engineer-query?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs
 
-- **Senior Product Marketing Manager (maternity leave coverage)** (RemoteOK, mifanaraka amin'ny "website")
-  https://remoteOK.com/remote-jobs/remote-senior-product-marketing-manager-maternity-leave-coverage-salsify-1138892
+- **Checkr: Solutions Architect** (We Work Remotely: Remote jobs in design, programming, marketing and more, mifanaraka amin'ny "website")
+  https://weworkremotely.com/remote-jobs/checkr-solutions-architect?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs
 
-- **Executive Business Partner (Executive Assistant)** (RemoteOK, mifanaraka amin'ny "website")
-  https://remoteOK.com/remote-jobs/remote-executive-business-partner-executive-assistant-the-nielsen-company-1138883
+- **Legion: Principal Software Engineer, DevOps** (We Work Remotely: Remote jobs in design, programming, marketing and more, mifanaraka amin'ny "mobile app")
+  https://weworkremotely.com/remote-jobs/legion-principal-software-engineer-devops?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs
