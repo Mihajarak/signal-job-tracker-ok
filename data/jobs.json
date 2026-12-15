@@ -1,5 +1,45 @@
 [
   {
+    "title": "Ontologist [gn] | Actian Ontology Lab",
+    "link": "https://remoteOK.com/remote-jobs/remote-ontologist-gn-actian-ontology-lab-actian-1138922",
+    "source": "RemoteOK",
+    "date": "2026-12-14T10:20:30+00:00",
+    "matchedKeyword": "backend",
+    "foundAt": "2026-12-15T11:56:02.636Z"
+  },
+  {
+    "title": "Customer Success Account Manager",
+    "link": "https://remoteOK.com/remote-jobs/remote-customer-success-account-manager-adobe-1138918",
+    "source": "RemoteOK",
+    "date": "2026-12-14T09:00:22+00:00",
+    "matchedKeyword": "website",
+    "foundAt": "2026-12-15T11:56:02.636Z"
+  },
+  {
+    "title": "Senior/Staff Engineer - Agent Shield",
+    "link": "https://remoteOK.com/remote-jobs/remote-senior-staff-engineer-agent-shield-twilio-1138915",
+    "source": "RemoteOK",
+    "date": "2026-12-14T01:40:09+00:00",
+    "matchedKeyword": "website",
+    "foundAt": "2026-12-15T11:56:02.636Z"
+  },
+  {
+    "title": "AI Software Engineer",
+    "link": "https://remoteOK.com/remote-jobs/remote-ai-software-engineer-ensono-1138911",
+    "source": "RemoteOK",
+    "date": "2026-12-14T00:20:08+00:00",
+    "matchedKeyword": "backend",
+    "foundAt": "2026-12-15T11:56:02.636Z"
+  },
+  {
+    "title": "Staff Backend Engineer, SF Extensibility and Ecosystem",
+    "link": "https://remoteOK.com/remote-jobs/remote-staff-backend-engineer-sf-extensibility-and-ecosystem-gitlab-1138909",
+    "source": "RemoteOK",
+    "date": "2026-12-14T00:00:09+00:00",
+    "matchedKeyword": "frontend",
+    "foundAt": "2026-12-15T11:56:02.636Z"
+  },
+  {
     "title": "Staff Backend Engineer, Unified Search and Query API",
     "link": "https://remoteOK.com/remote-jobs/remote-staff-backend-engineer-unified-search-and-query-api-gitlab-1138907",
     "source": "RemoteOK",
@@ -1958,6 +1998,14 @@
     "date": "2026-11-19T17:15:52+00:00",
     "matchedKeyword": "web development",
     "foundAt": "2026-11-20T17:56:59.493Z"
+  },
+  {
+    "title": "Mozilla: Staff Software Engineer, OS Integration",
+    "link": "https://weworkremotely.com/remote-jobs/mozilla-staff-software-engineer-os-integration?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+    "source": "We Work Remotely: Remote jobs in design, programming, marketing and more",
+    "date": "2026-11-19T17:03:26.000Z",
+    "matchedKeyword": "javascript",
+    "foundAt": "2026-12-15T11:56:02.629Z"
   },
   {
     "title": "Armada: Field CTO, AI Factory",
@@ -3950,53 +3998,5 @@
     "date": "2026-08-25T07:00:03+00:00",
     "matchedKeyword": "backend",
     "foundAt": "2026-08-26T07:27:37.652Z"
-  },
-  {
-    "title": "Customer Support Executive",
-    "link": "https://remoteOK.com/remote-jobs/remote-customer-support-executive-careeraiforge-1137106",
-    "source": "RemoteOK",
-    "date": "2026-08-24T15:44:48+00:00",
-    "matchedKeyword": "website",
-    "foundAt": "2026-08-25T16:09:45.116Z"
-  },
-  {
-    "title": "Bell Captain",
-    "link": "https://remoteOK.com/remote-jobs/remote-bell-captain-four-seasons-1137107",
-    "source": "RemoteOK",
-    "date": "2026-08-24T10:55:05+00:00",
-    "matchedKeyword": "content writing",
-    "foundAt": "2026-08-25T11:01:30.286Z"
-  },
-  {
-    "title": "Maintenance Operative",
-    "link": "https://remoteOK.com/remote-jobs/remote-maintenance-operative-scape-1137208",
-    "source": "RemoteOK",
-    "date": "2026-08-24T01:45:18+00:00",
-    "matchedKeyword": "react",
-    "foundAt": "2026-08-29T08:53:00.534Z"
-  },
-  {
-    "title": "DTP Operator",
-    "link": "https://remoteOK.com/remote-jobs/remote-dtp-operator-jobtrade-1137099",
-    "source": "RemoteOK",
-    "date": "2026-08-22T09:30:43+00:00",
-    "matchedKeyword": "content writing",
-    "foundAt": "2026-08-24T07:39:31.947Z"
-  },
-  {
-    "title": "LaunchDarkly: Engineering Manager, Experimentation",
-    "link": "https://weworkremotely.com/remote-jobs/launchdarkly-engineering-manager-experimentation",
-    "source": "We Work Remotely: Design Jobs",
-    "date": "2026-08-22T07:31:08.000Z",
-    "matchedKeyword": "backend",
-    "foundAt": "2026-08-22T07:36:58.642Z"
-  },
-  {
-    "title": "DESARROLLADOR FULL STACK",
-    "link": "https://remoteOK.com/remote-jobs/remote-desarrollador-full-stack-kruger-nearshore-llc-rekluti-1137062",
-    "source": "RemoteOK",
-    "date": "2026-08-22T00:00:12+00:00",
-    "matchedKeyword": "frontend",
-    "foundAt": "2026-08-23T01:47:18.849Z"
   }
 ]
