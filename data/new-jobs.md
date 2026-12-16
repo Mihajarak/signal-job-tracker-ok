@@ -1,19 +1,43 @@
-Nisy asa vaovao 6 hita:
+Nisy asa vaovao 14 hita:
 
-- **Mozilla: Staff Software Engineer, OS Integration** (We Work Remotely: Remote jobs in design, programming, marketing and more, mifanaraka amin'ny "javascript")
-  https://weworkremotely.com/remote-jobs/mozilla-staff-software-engineer-os-integration?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs
+- **Backblaze External Website: Solutions Engineer** (We Work Remotely: Remote jobs in design, programming, marketing and more, mifanaraka amin'ny "website")
+  https://weworkremotely.com/remote-jobs/backblaze-external-website-solutions-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs
 
-- **Ontologist [gn] | Actian Ontology Lab** (RemoteOK, mifanaraka amin'ny "backend")
-  https://remoteOK.com/remote-jobs/remote-ontologist-gn-actian-ontology-lab-actian-1138922
+- **Hefty (WoW Forever) â Artist / Graphic Designer** (RemoteOK, mifanaraka amin'ny "website")
+  https://remoteOK.com/remote-jobs/remote-hefty-wow-forever-artist-graphic-designer-gamurs-group-1138982
 
-- **Customer Success Account Manager** (RemoteOK, mifanaraka amin'ny "website")
-  https://remoteOK.com/remote-jobs/remote-customer-success-account-manager-adobe-1138918
+- **Engineering - Internal AI Transformation** (RemoteOK, mifanaraka amin'ny "backend")
+  https://remoteOK.com/remote-jobs/remote-engineering-internal-ai-transformation-elevenlabs-1138974
 
-- **Senior/Staff Engineer - Agent Shield** (RemoteOK, mifanaraka amin'ny "website")
-  https://remoteOK.com/remote-jobs/remote-senior-staff-engineer-agent-shield-twilio-1138915
+- **Safety Engineer (Backend Leaning)** (RemoteOK, mifanaraka amin'ny "frontend")
+  https://remoteOK.com/remote-jobs/remote-safety-engineer-backend-leaning-elevenlabs-1138972
 
-- **AI Software Engineer** (RemoteOK, mifanaraka amin'ny "backend")
-  https://remoteOK.com/remote-jobs/remote-ai-software-engineer-ensono-1138911
+- **Content Marketing Manager** (RemoteOK, mifanaraka amin'ny "website")
+  https://remoteOK.com/remote-jobs/remote-content-marketing-manager-salesloft-1138967
 
-- **Staff Backend Engineer, SF Extensibility and Ecosystem** (RemoteOK, mifanaraka amin'ny "frontend")
-  https://remoteOK.com/remote-jobs/remote-staff-backend-engineer-sf-extensibility-and-ecosystem-gitlab-1138909
+- **Director of Marketing - Clinical Data** (RemoteOK, mifanaraka amin'ny "website")
+  https://remoteOK.com/remote-jobs/remote-director-of-marketing-clinical-data-veeva-systems-1138961
+
+- **Inside Sales Representative 2 - Own Quota** (RemoteOK, mifanaraka amin'ny "website")
+  https://remoteOK.com/remote-jobs/remote-inside-sales-representative-2-own-quota-adobe-1138959
+
+- **Full-Stack Engineer (Frontend Leaning) - ElevenAI** (RemoteOK, mifanaraka amin'ny "frontend")
+  https://remoteOK.com/remote-jobs/remote-full-stack-engineer-frontend-leaning-elevenai-elevenlabs-1138958
+
+- **Media Operations Associate Director** (RemoteOK, mifanaraka amin'ny "website")
+  https://remoteOK.com/remote-jobs/remote-media-operations-associate-director-eversana-1138954
+
+- **Sales Enablement Manager** (RemoteOK, mifanaraka amin'ny "react")
+  https://remoteOK.com/remote-jobs/remote-sales-enablement-manager-think-ahead-1138948
+
+- **Marketing QA Specialist** (RemoteOK, mifanaraka amin'ny "website")
+  https://remoteOK.com/remote-jobs/remote-marketing-qa-specialist-one-1138946
+
+- **Senior Technical Account Manager** (RemoteOK, mifanaraka amin'ny "website")
+  https://remoteOK.com/remote-jobs/remote-senior-technical-account-manager-paxos-1138942
+
+- **CRO Manager E Commerce Â** (RemoteOK, mifanaraka amin'ny "copywriting")
+  https://remoteOK.com/remote-jobs/remote-cro-manager-e-commerce-a-evolve-digital-gmbh-1138940
+
+- **Platform Engineer** (RemoteOK, mifanaraka amin'ny "backend")
+  https://remoteOK.com/remote-jobs/remote-platform-engineer-kagi-1138937
