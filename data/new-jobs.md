@@ -1,43 +1,19 @@
-Nisy asa vaovao 14 hita:
+Nisy asa vaovao 6 hita:
 
-- **Backblaze External Website: Solutions Engineer** (We Work Remotely: Remote jobs in design, programming, marketing and more, mifanaraka amin'ny "website")
-  https://weworkremotely.com/remote-jobs/backblaze-external-website-solutions-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs
+- **Panel Content Manager** (RemoteOK, mifanaraka amin'ny "website")
+  https://remoteOK.com/remote-jobs/remote-panel-content-manager-m3usa-1139013
 
-- **Hefty (WoW Forever) â Artist / Graphic Designer** (RemoteOK, mifanaraka amin'ny "website")
-  https://remoteOK.com/remote-jobs/remote-hefty-wow-forever-artist-graphic-designer-gamurs-group-1138982
+- **Sales & Solutions Specialist** (RemoteOK, mifanaraka amin'ny "website")
+  https://remoteOK.com/remote-jobs/remote-sales-solutions-specialist-adobe-1139005
 
-- **Engineering - Internal AI Transformation** (RemoteOK, mifanaraka amin'ny "backend")
-  https://remoteOK.com/remote-jobs/remote-engineering-internal-ai-transformation-elevenlabs-1138974
+- **Senior SDE - Customer Engineering | Automation Testing - Selenium  | Pre-sales & Post-sales |** (RemoteOK, mifanaraka amin'ny "javascript")
+  https://remoteOK.com/remote-jobs/remote-senior-sde-customer-engineering-automation-testing-selenium-pre-sales-post-sales-browserstack-1139002
 
-- **Safety Engineer (Backend Leaning)** (RemoteOK, mifanaraka amin'ny "frontend")
-  https://remoteOK.com/remote-jobs/remote-safety-engineer-backend-leaning-elevenlabs-1138972
+- **Talent Acquisition Consultant** (RemoteOK, mifanaraka amin'ny "website")
+  https://remoteOK.com/remote-jobs/remote-talent-acquisition-consultant-browserstack-1138994
 
-- **Content Marketing Manager** (RemoteOK, mifanaraka amin'ny "website")
-  https://remoteOK.com/remote-jobs/remote-content-marketing-manager-salesloft-1138967
+- **Senior Forward Deployed Engineer, Post-Training** (RemoteOK, mifanaraka amin'ny "full stack")
+  https://remoteOK.com/remote-jobs/remote-senior-forward-deployed-engineer-post-training-nvidia-1138990
 
-- **Director of Marketing - Clinical Data** (RemoteOK, mifanaraka amin'ny "website")
-  https://remoteOK.com/remote-jobs/remote-director-of-marketing-clinical-data-veeva-systems-1138961
-
-- **Inside Sales Representative 2 - Own Quota** (RemoteOK, mifanaraka amin'ny "website")
-  https://remoteOK.com/remote-jobs/remote-inside-sales-representative-2-own-quota-adobe-1138959
-
-- **Full-Stack Engineer (Frontend Leaning) - ElevenAI** (RemoteOK, mifanaraka amin'ny "frontend")
-  https://remoteOK.com/remote-jobs/remote-full-stack-engineer-frontend-leaning-elevenai-elevenlabs-1138958
-
-- **Media Operations Associate Director** (RemoteOK, mifanaraka amin'ny "website")
-  https://remoteOK.com/remote-jobs/remote-media-operations-associate-director-eversana-1138954
-
-- **Sales Enablement Manager** (RemoteOK, mifanaraka amin'ny "react")
-  https://remoteOK.com/remote-jobs/remote-sales-enablement-manager-think-ahead-1138948
-
-- **Marketing QA Specialist** (RemoteOK, mifanaraka amin'ny "website")
-  https://remoteOK.com/remote-jobs/remote-marketing-qa-specialist-one-1138946
-
-- **Senior Technical Account Manager** (RemoteOK, mifanaraka amin'ny "website")
-  https://remoteOK.com/remote-jobs/remote-senior-technical-account-manager-paxos-1138942
-
-- **CRO Manager E Commerce Â** (RemoteOK, mifanaraka amin'ny "copywriting")
-  https://remoteOK.com/remote-jobs/remote-cro-manager-e-commerce-a-evolve-digital-gmbh-1138940
-
-- **Platform Engineer** (RemoteOK, mifanaraka amin'ny "backend")
-  https://remoteOK.com/remote-jobs/remote-platform-engineer-kagi-1138937
+- **Lead Engineer - Customer Engineering | Automation Testing - Selenium  | Pre-sales & Post-sales** (RemoteOK, mifanaraka amin'ny "javascript")
+  https://remoteOK.com/remote-jobs/remote-lead-engineer-customer-engineering-automation-testing-selenium-pre-sales-post-sales-browserstack-1138989
