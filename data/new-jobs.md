@@ -1,7 +1,10 @@
-Nisy asa vaovao 2 hita:
+Nisy asa vaovao 3 hita:
 
-- **Product Marketing Manager (B2B)** (RemoteOK, mifanaraka amin'ny "website")
-  https://remoteOK.com/remote-jobs/remote-product-marketing-manager-b2b-salsify-1139026
+- **Corporate Account Executive (Remote, NZD)** (RemoteOK, mifanaraka amin'ny "website")
+  https://remoteOK.com/remote-jobs/remote-corporate-account-executive-remote-nzd-crowdstrike-1139044
 
-- **Customer Marketing Lead** (RemoteOK, mifanaraka amin'ny "mobile app")
-  https://remoteOK.com/remote-jobs/remote-customer-marketing-lead-lyra-health-1139019
+- **Creative Strategy Manager** (RemoteOK, mifanaraka amin'ny "video editing")
+  https://remoteOK.com/remote-jobs/remote-creative-strategy-manager-performyard-1139035
+
+- **Territory Sales Specialist - CNS - San Antonio/Austin** (RemoteOK, mifanaraka amin'ny "website")
+  https://remoteOK.com/remote-jobs/remote-territory-sales-specialist-cns-san-antonio-austin-eversana-1139029
