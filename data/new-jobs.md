@@ -1,7 +1,7 @@
 Nisy asa vaovao 2 hita:
 
-- **Strategic Account Executive (Hunter)** (RemoteOK, mifanaraka amin'ny "website")
-  https://remoteOK.com/remote-jobs/remote-strategic-account-executive-hunter-salsify-1139068
+- **Senior Software Engineer (UI/UX)** (RemoteOK, mifanaraka amin'ny "frontend")
+  https://remoteOK.com/remote-jobs/remote-senior-software-engineer-ui-ux-finstrat-management-1139082
 
-- **Agentic Growth & Conversion Specialist (Remote)** (RemoteOK, mifanaraka amin'ny "website")
-  https://remoteOK.com/remote-jobs/remote-agentic-growth-conversion-specialist-remote-decile-group-1139067
+- **Senior Frontend Engineer (React** (RemoteOK, mifanaraka amin'ny "frontend")
+  https://remoteOK.com/remote-jobs/remote-senior-frontend-engineer-react-finstrat-management-1139081
