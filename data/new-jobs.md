@@ -1,28 +1,19 @@
-Nisy asa vaovao 9 hita:
+Nisy asa vaovao 6 hita:
 
-- **Oscar Health: Senior Manager, Network Medical Economics** (We Work Remotely: Remote jobs in design, programming, marketing and more, mifanaraka amin'ny "full stack")
-  https://weworkremotely.com/remote-jobs/oscar-health-senior-manager-network-medical-economics?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs
+- **OKX: Associate General Counsel** (We Work Remotely: Remote jobs in design, programming, marketing and more, mifanaraka amin'ny "website")
+  https://weworkremotely.com/remote-jobs/okx-associate-general-counsel?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs
 
-- **Wrike: Senior Product Builder - Talent Pool** (We Work Remotely: Remote jobs in design, programming, marketing and more, mifanaraka amin'ny "frontend")
-  https://weworkremotely.com/remote-jobs/wrike-senior-product-builder-talent-pool?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs
+- **OKX: Affiliate Manager** (We Work Remotely: Remote jobs in design, programming, marketing and more, mifanaraka amin'ny "website")
+  https://weworkremotely.com/remote-jobs/okx-affiliate-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs
 
-- **Ritual: Growth Engineer** (We Work Remotely: Remote jobs in design, programming, marketing and more, mifanaraka amin'ny "typescript")
-  https://weworkremotely.com/remote-jobs/ritual-growth-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs
+- **CircleCI: Staff Software Engineer, On-Prem** (We Work Remotely: Remote jobs in design, programming, marketing and more, mifanaraka amin'ny "backend")
+  https://weworkremotely.com/remote-jobs/circleci-staff-software-engineer-on-prem?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs
 
-- **Ritual: Frontend Engineer** (We Work Remotely: Remote jobs in design, programming, marketing and more, mifanaraka amin'ny "frontend")
-  https://weworkremotely.com/remote-jobs/ritual-frontend-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs
+- **Tailscale: Billing Engineer** (We Work Remotely: Remote jobs in design, programming, marketing and more, mifanaraka amin'ny "backend")
+  https://weworkremotely.com/remote-jobs/tailscale-billing-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs
 
-- **Smartsheet: Software Engineer II - Full Stack (Remote Eligible)** (We Work Remotely: Remote jobs in design, programming, marketing and more, mifanaraka amin'ny "full stack")
-  https://weworkremotely.com/remote-jobs/smartsheet-software-engineer-ii-full-stack-remote-eligible?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs
+- **GitLab: Backend Engineer (Ruby), AI Engineering: AI Catalog** (We Work Remotely: Remote jobs in design, programming, marketing and more, mifanaraka amin'ny "frontend")
+  https://weworkremotely.com/remote-jobs/gitlab-backend-engineer-ruby-ai-engineering-ai-catalog?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs
 
-- **Senior React Full-stack Developer** (Remotive, mifanaraka amin'ny "front-end")
-  https://remotive.com/remote-jobs/software-development/senior-react-full-stack-developer-2091138
-
-- **Software Engineer III - AI SDLC Engineer (Remote)** (RemoteOK, mifanaraka amin'ny "website")
-  https://remoteOK.com/remote-jobs/remote-software-engineer-iii-ai-sdlc-engineer-remote-crowdstrike-1139276
-
-- **Sr. Product Operations Manager, Falcon Complete (Remote)** (RemoteOK, mifanaraka amin'ny "website")
-  https://remoteOK.com/remote-jobs/remote-sr-product-operations-manager-falcon-complete-remote-crowdstrike-1139274
-
-- **Senior Recruiter** (RemoteOK, mifanaraka amin'ny "content writing")
-  https://remoteOK.com/remote-jobs/remote-senior-recruiter-directive-1139270
+- **garden3d: Motion Designer** (We Work Remotely: Design Jobs, mifanaraka amin'ny "website")
+  https://weworkremotely.com/remote-jobs/garden3d-motion-designer?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs
