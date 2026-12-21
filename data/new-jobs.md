@@ -1,22 +1,25 @@
-Nisy asa vaovao 7 hita:
+Nisy asa vaovao 8 hita:
 
-- **Smartsheet: Sr. Software Engineer I (Remote Eligible)** (We Work Remotely: Remote jobs in design, programming, marketing and more, mifanaraka amin'ny "frontend")
-  https://weworkremotely.com/remote-jobs/smartsheet-sr-software-engineer-i-remote-eligible?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs
+- **Elation Health: Staff Software Engineer** (We Work Remotely: Remote jobs in design, programming, marketing and more, mifanaraka amin'ny "front-end")
+  https://weworkremotely.com/remote-jobs/elation-health-staff-software-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs
 
-- **Reddit: Engineering Manager, Ads Product Catalogs** (We Work Remotely: Remote jobs in design, programming, marketing and more, mifanaraka amin'ny "backend")
-  https://weworkremotely.com/remote-jobs/reddit-engineering-manager-ads-product-catalogs?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs
+- **Affirm: Analytics Lead, Full Stack** (We Work Remotely: Remote jobs in design, programming, marketing and more, mifanaraka amin'ny "full stack")
+  https://weworkremotely.com/remote-jobs/affirm-analytics-lead-full-stack-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs
 
-- **OKX: Compliance Analyst / Senior Compliance Analyst (Special Investigations)** (We Work Remotely: Remote jobs in design, programming, marketing and more, mifanaraka amin'ny "website")
-  https://weworkremotely.com/remote-jobs/okx-compliance-analyst-senior-compliance-analyst-special-investigations?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs
+- **Affirm: Analytics Lead, Full Stack** (We Work Remotely: Remote jobs in design, programming, marketing and more, mifanaraka amin'ny "full stack")
+  https://weworkremotely.com/remote-jobs/affirm-analytics-lead-full-stack?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs
 
-- **Coinbase: Compliance, International Investigations Associate** (We Work Remotely: Remote jobs in design, programming, marketing and more, mifanaraka amin'ny "react")
-  https://weworkremotely.com/remote-jobs/coinbase-compliance-international-investigations-associate?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs
+- **Coinbase: Compliance Investigations Associate** (We Work Remotely: Remote jobs in design, programming, marketing and more, mifanaraka amin'ny "react")
+  https://weworkremotely.com/remote-jobs/coinbase-compliance-investigations-associate?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs
 
-- **Recruiter** (RemoteOK, mifanaraka amin'ny "website")
-  https://remoteOK.com/remote-jobs/remote-recruiter-browserstack-1139338
+- **Descript: Software Engineer, Product** (We Work Remotely: Remote jobs in design, programming, marketing and more, mifanaraka amin'ny "react")
+  https://weworkremotely.com/remote-jobs/descript-software-engineer-product?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs
 
-- **Customer Engineering Manager** (RemoteOK, mifanaraka amin'ny "mobile app")
-  https://remoteOK.com/remote-jobs/remote-customer-engineering-manager-browserstack-1139337
+- **Alloy: Senior Solutions Architect - Transaction Monitoring** (We Work Remotely: Remote jobs in design, programming, marketing and more, mifanaraka amin'ny "website")
+  https://weworkremotely.com/remote-jobs/alloy-senior-solutions-architect-transaction-monitoring?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs
 
-- **Staff Engineer / Tech Lead- HazardHub** (RemoteOK, mifanaraka amin'ny "front-end")
-  https://remoteOK.com/remote-jobs/remote-staff-engineer-tech-lead-hazardhub-guidewire-1139336
+- **Upstart: Frontend Software Engineer, Personal Loans** (We Work Remotely: Remote jobs in design, programming, marketing and more, mifanaraka amin'ny "frontend")
+  https://weworkremotely.com/remote-jobs/upstart-frontend-software-engineer-personal-loans?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs
+
+- **Senior Account Manager** (RemoteOK, mifanaraka amin'ny "mobile app")
+  https://remoteOK.com/remote-jobs/remote-senior-account-manager-revx-1139342
