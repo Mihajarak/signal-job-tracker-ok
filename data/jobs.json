@@ -8,6 +8,30 @@
     "foundAt": "2026-12-20T17:12:02.927Z"
   },
   {
+    "title": "Recruiter",
+    "link": "https://remoteOK.com/remote-jobs/remote-recruiter-browserstack-1139338",
+    "source": "RemoteOK",
+    "date": "2026-12-20T14:40:08+00:00",
+    "matchedKeyword": "website",
+    "foundAt": "2026-12-21T16:00:02.834Z"
+  },
+  {
+    "title": "Customer Engineering Manager",
+    "link": "https://remoteOK.com/remote-jobs/remote-customer-engineering-manager-browserstack-1139337",
+    "source": "RemoteOK",
+    "date": "2026-12-20T14:20:08+00:00",
+    "matchedKeyword": "mobile app",
+    "foundAt": "2026-12-21T16:00:02.834Z"
+  },
+  {
+    "title": "Staff Engineer / Tech Lead- HazardHub",
+    "link": "https://remoteOK.com/remote-jobs/remote-staff-engineer-tech-lead-hazardhub-guidewire-1139336",
+    "source": "RemoteOK",
+    "date": "2026-12-20T14:00:08+00:00",
+    "matchedKeyword": "front-end",
+    "foundAt": "2026-12-21T16:00:02.834Z"
+  },
+  {
     "title": "Senior Full-Stack Software Engineer, Storage Management Platform - DGX Cloud",
     "link": "https://remoteOK.com/remote-jobs/remote-senior-full-stack-software-engineer-storage-management-platform-dgx-cloud-nvidia-1139306",
     "source": "RemoteOK",
@@ -2040,6 +2064,38 @@
     "foundAt": "2026-11-24T01:49:41.527Z"
   },
   {
+    "title": "Smartsheet: Sr. Software Engineer I (Remote Eligible)",
+    "link": "https://weworkremotely.com/remote-jobs/smartsheet-sr-software-engineer-i-remote-eligible?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
+    "source": "We Work Remotely: Remote jobs in design, programming, marketing and more",
+    "date": "2026-11-22T18:32:04.000Z",
+    "matchedKeyword": "frontend",
+    "foundAt": "2026-12-21T16:00:02.826Z"
+  },
+  {
+    "title": "Reddit: Engineering Manager, Ads Product Catalogs",
+    "link": "https://weworkremotely.com/remote-jobs/reddit-engineering-manager-ads-product-catalogs?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
+    "source": "We Work Remotely: Remote jobs in design, programming, marketing and more",
+    "date": "2026-11-22T18:31:25.000Z",
+    "matchedKeyword": "backend",
+    "foundAt": "2026-12-21T16:00:02.826Z"
+  },
+  {
+    "title": "OKX: Compliance Analyst / Senior Compliance Analyst (Special Investigations)",
+    "link": "https://weworkremotely.com/remote-jobs/okx-compliance-analyst-senior-compliance-analyst-special-investigations?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
+    "source": "We Work Remotely: Remote jobs in design, programming, marketing and more",
+    "date": "2026-11-22T18:31:25.000Z",
+    "matchedKeyword": "website",
+    "foundAt": "2026-12-21T16:00:02.826Z"
+  },
+  {
+    "title": "Coinbase: Compliance, International Investigations Associate",
+    "link": "https://weworkremotely.com/remote-jobs/coinbase-compliance-international-investigations-associate?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+    "source": "We Work Remotely: Remote jobs in design, programming, marketing and more",
+    "date": "2026-11-22T18:31:11.000Z",
+    "matchedKeyword": "react",
+    "foundAt": "2026-12-21T16:00:02.826Z"
+  },
+  {
     "title": "Lightbox Animation: Senior Storyboard Artist",
     "link": "https://weworkremotely.com/remote-jobs/lightbox-animation-senior-storyboard-artist?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
     "source": "We Work Remotely: Design Jobs",
@@ -3942,61 +3998,5 @@
     "date": "2026-10-06T19:35:42+00:00",
     "matchedKeyword": "copywriting",
     "foundAt": "2026-10-07T23:31:42.122Z"
-  },
-  {
-    "title": "Lemon.io: Senior Angular Full-stack Developer",
-    "link": "https://weworkremotely.com/remote-jobs/lemon-io-senior-angular-full-stack-developer",
-    "source": "We Work Remotely: Remote jobs in design, programming, marketing and more",
-    "date": "2026-10-06T13:25:57.000Z",
-    "matchedKeyword": "front-end",
-    "foundAt": "2026-10-27T14:50:56.353Z"
-  },
-  {
-    "title": "Software Engineer / AI Code Trainer (Python, Web, Full Stack)",
-    "link": "https://remotive.com/remote-jobs/software-development/software-engineer-ai-code-trainer-python-web-full-stack-2091149",
-    "source": "Remotive",
-    "date": "2026-10-05T05:15:43",
-    "matchedKeyword": "web developer",
-    "foundAt": "2026-10-06T14:04:44.302Z"
-  },
-  {
-    "title": "Stripe: Abuse Research Engineer",
-    "link": "https://weworkremotely.com/remote-jobs/stripe-abuse-research-engineer",
-    "source": "We Work Remotely: Remote jobs in design, programming, marketing and more",
-    "date": "2026-10-04T07:31:08.000Z",
-    "matchedKeyword": "react",
-    "foundAt": "2026-10-19T11:07:54.474Z"
-  },
-  {
-    "title": "Humane World for Animals: Web Designer, eCRM",
-    "link": "https://weworkremotely.com/remote-jobs/humane-world-for-animals-web-designer-ecrm-1",
-    "source": "We Work Remotely: Remote jobs in design, programming, marketing and more",
-    "date": "2026-10-02T17:39:45.000Z",
-    "matchedKeyword": "web developer",
-    "foundAt": "2026-10-17T11:05:03.231Z"
-  },
-  {
-    "title": "Senior React Full-stack Developer",
-    "link": "https://remotive.com/remote-jobs/software-development/senior-react-full-stack-developer-2091133",
-    "source": "Remotive",
-    "date": "2026-10-02T13:30:06",
-    "matchedKeyword": "fullstack",
-    "foundAt": "2026-10-04T11:14:47.073Z"
-  },
-  {
-    "title": "Vercel: Design Engineer",
-    "link": "https://weworkremotely.com/remote-jobs/vercel-design-engineer",
-    "source": "We Work Remotely: Design Jobs",
-    "date": "2026-10-01T07:30:47.000Z",
-    "matchedKeyword": "website",
-    "foundAt": "2026-10-01T08:43:34.555Z"
-  },
-  {
-    "title": "Calm.com: Senior Product Designer",
-    "link": "https://weworkremotely.com/remote-jobs/calm-com-senior-product-designer",
-    "source": "We Work Remotely: Design Jobs",
-    "date": "2026-10-01T07:30:47.000Z",
-    "matchedKeyword": "mobile app",
-    "foundAt": "2026-10-01T08:43:34.555Z"
   }
 ]
