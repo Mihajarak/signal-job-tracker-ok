@@ -1,5 +1,21 @@
 [
   {
+    "title": "Sr. Automation QA Engineer",
+    "link": "https://remoteOK.com/remote-jobs/remote-sr-automation-qa-engineer-thomson-reuters-1139357",
+    "source": "RemoteOK",
+    "date": "2026-12-21T04:40:09+00:00",
+    "matchedKeyword": "frontend",
+    "foundAt": "2026-12-22T11:15:28.691Z"
+  },
+  {
+    "title": "Cloud Incident Response Sr. Consultant (Remote)",
+    "link": "https://remoteOK.com/remote-jobs/remote-cloud-incident-response-sr-consultant-remote-crowdstrike-1139356",
+    "source": "RemoteOK",
+    "date": "2026-12-21T04:20:08+00:00",
+    "matchedKeyword": "website",
+    "foundAt": "2026-12-22T11:15:28.691Z"
+  },
+  {
     "title": "Sr. Director, Technical Program Management - AI Systems (Remote)",
     "link": "https://remoteOK.com/remote-jobs/remote-sr-director-technical-program-management-ai-systems-remote-crowdstrike-1139352",
     "source": "RemoteOK",
@@ -2032,6 +2048,22 @@
     "foundAt": "2026-11-25T15:57:05.970Z"
   },
   {
+    "title": "Airbnb: Senior Mobile Software Engineer, Quality Engineering",
+    "link": "https://weworkremotely.com/remote-jobs/airbnb-senior-mobile-software-engineer-quality-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+    "source": "We Work Remotely: Remote jobs in design, programming, marketing and more",
+    "date": "2026-11-24T06:02:03.000Z",
+    "matchedKeyword": "android",
+    "foundAt": "2026-12-22T11:15:28.685Z"
+  },
+  {
+    "title": "Stripe: Backend Engineer, Developer & End-user Experience Platform",
+    "link": "https://weworkremotely.com/remote-jobs/stripe-backend-engineer-developer-end-user-experience-platform?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
+    "source": "We Work Remotely: Remote jobs in design, programming, marketing and more",
+    "date": "2026-11-24T06:01:32.000Z",
+    "matchedKeyword": "backend",
+    "foundAt": "2026-12-22T11:15:28.685Z"
+  },
+  {
     "title": "Real Estate Executive Assistant 21370",
     "link": "https://remoteOK.com/remote-jobs/remote-real-estate-executive-assistant-21370-wing-assistant-1138078",
     "source": "RemoteOK",
@@ -2046,6 +2078,14 @@
     "date": "2026-11-24T00:00:07+00:00",
     "matchedKeyword": "react",
     "foundAt": "2026-11-25T05:19:28.735Z"
+  },
+  {
+    "title": "Reddit: Frontend Engineer, Ads Campaign Manager",
+    "link": "https://weworkremotely.com/remote-jobs/reddit-frontend-engineer-ads-campaign-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
+    "source": "We Work Remotely: Remote jobs in design, programming, marketing and more",
+    "date": "2026-11-23T18:32:28.000Z",
+    "matchedKeyword": "frontend",
+    "foundAt": "2026-12-22T11:15:28.685Z"
   },
   {
     "title": "Elation Health: Staff Software Engineer",
@@ -3958,45 +3998,5 @@
     "date": "2026-10-13T00:00:18+00:00",
     "matchedKeyword": "backend",
     "foundAt": "2026-10-14T02:05:59.955Z"
-  },
-  {
-    "title": "Graphic Designer & Video Editor",
-    "link": "https://remoteOK.com/remote-jobs/remote-graphic-designer-video-editor-bluetuskr-1137507",
-    "source": "RemoteOK",
-    "date": "2026-10-13T00:00:06+00:00",
-    "matchedKeyword": "web developer",
-    "foundAt": "2026-10-14T02:05:59.955Z"
-  },
-  {
-    "title": "Toptal: Applied AI Engineers for telecommunications company",
-    "link": "https://weworkremotely.com/remote-jobs/toptal-applied-ai-engineers-for-telecommunications-company",
-    "source": "We Work Remotely: Remote jobs in design, programming, marketing and more",
-    "date": "2026-10-12T16:38:01.000Z",
-    "matchedKeyword": "backend",
-    "foundAt": "2026-10-31T11:07:19.637Z"
-  },
-  {
-    "title": "Toptal: Full-Stack E-commerce Developer with Sage X3 Experience",
-    "link": "https://weworkremotely.com/remote-jobs/toptal-full-stack-e-commerce-developer-with-sage-x3-experience",
-    "source": "We Work Remotely: Remote jobs in design, programming, marketing and more",
-    "date": "2026-10-12T13:52:56.000Z",
-    "matchedKeyword": "javascript",
-    "foundAt": "2026-10-30T07:39:51.889Z"
-  },
-  {
-    "title": "Senior Sales Executive Central Region",
-    "link": "https://remoteOK.com/remote-jobs/remote-senior-sales-executive-central-region-simspace-corporation-1137498",
-    "source": "RemoteOK",
-    "date": "2026-10-12T00:00:04+00:00",
-    "matchedKeyword": "content writing",
-    "foundAt": "2026-10-13T03:26:48.759Z"
-  },
-  {
-    "title": "Marketing and Sales Administrator",
-    "link": "https://remoteOK.com/remote-jobs/remote-marketing-and-sales-administrator-hunt-st-1137488",
-    "source": "RemoteOK",
-    "date": "2026-10-11T08:00:06+00:00",
-    "matchedKeyword": "content writing",
-    "foundAt": "2026-10-12T15:04:05.867Z"
   }
 ]
