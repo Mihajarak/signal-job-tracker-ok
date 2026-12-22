@@ -1,5 +1,13 @@
 [
   {
+    "title": "Frontend Engineer",
+    "link": "https://remoteOK.com/remote-jobs/remote-frontend-engineer-airalo-1139369",
+    "source": "RemoteOK",
+    "date": "2026-12-21T17:40:07+00:00",
+    "matchedKeyword": "frontend",
+    "foundAt": "2026-12-22T18:10:18.747Z"
+  },
+  {
     "title": "Sr. Automation QA Engineer",
     "link": "https://remoteOK.com/remote-jobs/remote-sr-automation-qa-engineer-thomson-reuters-1139357",
     "source": "RemoteOK",
@@ -2936,6 +2944,14 @@
     "foundAt": "2026-11-20T17:56:59.495Z"
   },
   {
+    "title": "Proxify AB: Senior Fullstack Developer (React.js / Node.js)",
+    "link": "https://weworkremotely.com/remote-jobs/proxify-ab-senior-fullstack-developer-react-js-node-js-6?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+    "source": "We Work Remotely: Remote jobs in design, programming, marketing and more",
+    "date": "2026-11-19T10:40:24.000Z",
+    "matchedKeyword": "backend",
+    "foundAt": "2026-12-22T18:10:18.742Z"
+  },
+  {
     "title": "Briefing Content Strategist",
     "link": "https://remoteOK.com/remote-jobs/remote-briefing-content-strategist-stripe-1137812",
     "source": "RemoteOK",
@@ -3625,6 +3641,14 @@
   },
   {
     "title": "Cambridge Information Group Inc: Front-End Developer",
+    "link": "https://weworkremotely.com/remote-jobs/cambridge-information-group-inc-front-end-developer?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
+    "source": "We Work Remotely: Remote jobs in design, programming, marketing and more",
+    "date": "2026-10-28T21:42:43.000Z",
+    "matchedKeyword": "web development",
+    "foundAt": "2026-12-22T18:10:18.742Z"
+  },
+  {
+    "title": "Cambridge Information Group Inc: Front-End Developer",
     "link": "https://weworkremotely.com/remote-jobs/cambridge-information-group-inc-front-end-developer",
     "source": "We Work Remotely: Remote jobs in design, programming, marketing and more",
     "date": "2026-10-28T21:42:43.000Z",
@@ -3974,29 +3998,5 @@
     "date": "2026-10-15T07:31:21.000Z",
     "matchedKeyword": "typescript",
     "foundAt": "2026-11-03T17:40:56.560Z"
-  },
-  {
-    "title": "Upgrade: AI Experience Engineer (Conversational AI)",
-    "link": "https://weworkremotely.com/remote-jobs/upgrade-ai-experience-engineer-conversational-ai",
-    "source": "We Work Remotely: Remote jobs in design, programming, marketing and more",
-    "date": "2026-10-15T07:31:14.000Z",
-    "matchedKeyword": "frontend",
-    "foundAt": "2026-11-03T09:55:47.255Z"
-  },
-  {
-    "title": "Sr REACT NATIVE",
-    "link": "https://remoteOK.com/remote-jobs/remote-sr-react-native-somnio-software-1137523",
-    "source": "RemoteOK",
-    "date": "2026-10-15T00:00:19+00:00",
-    "matchedKeyword": "react",
-    "foundAt": "2026-10-16T01:06:22.672Z"
-  },
-  {
-    "title": "Principal Software Engineer",
-    "link": "https://remoteOK.com/remote-jobs/remote-principal-software-engineer-vytalize-health-1137508",
-    "source": "RemoteOK",
-    "date": "2026-10-13T00:00:18+00:00",
-    "matchedKeyword": "backend",
-    "foundAt": "2026-10-14T02:05:59.955Z"
   }
 ]
