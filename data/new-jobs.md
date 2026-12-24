@@ -1,19 +1,13 @@
-Nisy asa vaovao 6 hita:
+Nisy asa vaovao 4 hita:
 
-- **Wrike: Staff Software Engineer** (We Work Remotely: Remote jobs in design, programming, marketing and more, mifanaraka amin'ny "backend")
-  https://weworkremotely.com/remote-jobs/wrike-staff-software-engineer-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs
+- **Sumo Logic: Principal Software Engineer** (We Work Remotely: Remote jobs in design, programming, marketing and more, mifanaraka amin'ny "backend")
+  https://weworkremotely.com/remote-jobs/sumo-logic-principal-software-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs
 
-- **Wrike: Staff Software Engineer** (We Work Remotely: Remote jobs in design, programming, marketing and more, mifanaraka amin'ny "backend")
-  https://weworkremotely.com/remote-jobs/wrike-staff-software-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs
+- **Cata-Kor: Graphic Designer** (We Work Remotely: Design Jobs, mifanaraka amin'ny "after effects")
+  https://weworkremotely.com/remote-jobs/cata-kor-graphic-designer?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs
 
-- **Datadog: Senior Sales Engineer - Majors (Central)** (We Work Remotely: Remote jobs in design, programming, marketing and more, mifanaraka amin'ny "website")
-  https://weworkremotely.com/remote-jobs/datadog-senior-sales-engineer-majors-central?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs
+- **Information Technology Services Support Specialist** (RemoteOK, mifanaraka amin'ny "content writing")
+  https://remoteOK.com/remote-jobs/remote-information-technology-services-support-specialist-petvet-care-centers-1139465
 
-- **Senior Contract Lifecycle Management Administrator** (RemoteOK, mifanaraka amin'ny "javascript")
-  https://remoteOK.com/remote-jobs/remote-senior-contract-lifecycle-management-administrator-nvidia-1139455
-
-- **VP, AI Safety** (RemoteOK, mifanaraka amin'ny "website")
-  https://remoteOK.com/remote-jobs/remote-vp-ai-safety-crowdstrike-1139454
-
-- **Implementation Engineer - Identity Threat Detection & Response (Remote, IND)** (RemoteOK, mifanaraka amin'ny "website")
-  https://remoteOK.com/remote-jobs/remote-implementation-engineer-identity-threat-detection-response-remote-ind-crowdstrike-1139453
+- **Coordinator - Casino Lifecycle, CRM** (RemoteOK, mifanaraka amin'ny "react")
+  https://remoteOK.com/remote-jobs/remote-coordinator-casino-lifecycle-crm-hard-rock-digital-1139459
