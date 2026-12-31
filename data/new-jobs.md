@@ -1,28 +1,31 @@
-Nisy asa vaovao 9 hita:
+Nisy asa vaovao 10 hita:
 
-- **VetsEZ: Senior Backend Engineer (Remote Opportunity)** (We Work Remotely: Remote jobs in design, programming, marketing and more, mifanaraka amin'ny "backend")
-  https://weworkremotely.com/remote-jobs/vetsez-senior-backend-engineer-remote-opportunity?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs
+- **Z1 Tech: Director/Vice President, App-Install Campaigns** (We Work Remotely: Remote jobs in design, programming, marketing and more, mifanaraka amin'ny "mobile app")
+  https://weworkremotely.com/remote-jobs/z1-tech-director-vice-president-app-install-campaigns?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs
 
-- **Clover Health: Senior Software Engineer (R&D)** (We Work Remotely: Remote jobs in design, programming, marketing and more, mifanaraka amin'ny "frontend")
-  https://weworkremotely.com/remote-jobs/clover-health-senior-software-engineer-r-d?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs
+- **Mercury: Senior Engineering Manager - Mobile** (We Work Remotely: Remote jobs in design, programming, marketing and more, mifanaraka amin'ny "backend")
+  https://weworkremotely.com/remote-jobs/mercury-senior-engineering-manager-mobile?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs
 
-- **Smartsheet: Sr. Software Engineer II, AI Experience (Remote Eligible)** (We Work Remotely: Remote jobs in design, programming, marketing and more, mifanaraka amin'ny "frontend")
-  https://weworkremotely.com/remote-jobs/smartsheet-sr-software-engineer-ii-ai-experience-remote-eligible?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs
+- **Mercury: Senior Engineering Manager - GTM** (We Work Remotely: Remote jobs in design, programming, marketing and more, mifanaraka amin'ny "backend")
+  https://weworkremotely.com/remote-jobs/mercury-senior-engineering-manager-gtm?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs
 
-- **Bybit: VIP Relationship Manager, Korea** (We Work Remotely: Remote jobs in design, programming, marketing and more, mifanaraka amin'ny "front-end")
-  https://weworkremotely.com/remote-jobs/bybit-vip-relationship-manager-korea?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs
+- **Carrot: Software Engineer** (We Work Remotely: Remote jobs in design, programming, marketing and more, mifanaraka amin'ny "react")
+  https://weworkremotely.com/remote-jobs/carrot-software-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs
 
-- **Twilio: Machine Learning Engineer 4** (We Work Remotely: Remote jobs in design, programming, marketing and more, mifanaraka amin'ny "website")
-  https://weworkremotely.com/remote-jobs/twilio-machine-learning-engineer-4?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs
+- **Bounteous: AEM Front End Architect** (We Work Remotely: Remote jobs in design, programming, marketing and more, mifanaraka amin'ny "frontend")
+  https://weworkremotely.com/remote-jobs/bounteous-aem-front-end-architect?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs
 
-- **Affirm: Analytics Manager, Full Stack** (We Work Remotely: Remote jobs in design, programming, marketing and more, mifanaraka amin'ny "full stack")
-  https://weworkremotely.com/remote-jobs/affirm-analytics-manager-full-stack?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs
-
-- **Netrix Global: Senior Legal VDI Support** (We Work Remotely: Remote jobs in design, programming, marketing and more, mifanaraka amin'ny "backend")
-  https://weworkremotely.com/remote-jobs/netrix-global-senior-legal-vdi-support?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs
-
-- **Warner Music Group: Senior Software Engineer,  Financial Operations Engineering** (We Work Remotely: Remote jobs in design, programming, marketing and more, mifanaraka amin'ny "backend")
-  https://weworkremotely.com/remote-jobs/warner-music-group-senior-software-engineer-financial-operations-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs
+- **Revinate: Director, Strategic Finance (FP&A)** (We Work Remotely: Remote jobs in design, programming, marketing and more, mifanaraka amin'ny "website")
+  https://weworkremotely.com/remote-jobs/revinate-director-strategic-finance-fp-a?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs
 
 - **Cata-Kor: Graphic Designer** (We Work Remotely: Design Jobs, mifanaraka amin'ny "after effects")
   https://weworkremotely.com/remote-jobs/cata-kor-graphic-designer?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs
+
+- **Tech Lead Full-Stack Rails Engineer** (Remotive, mifanaraka amin'ny "front-end")
+  https://remotive.com/remote-jobs/software-development/tech-lead-full-stack-rails-engineer-2069746
+
+- **Sr. Principal Engineer, Frontier Agentic AI (Remote)** (RemoteOK, mifanaraka amin'ny "website")
+  https://remoteOK.com/remote-jobs/remote-sr-principal-engineer-frontier-agentic-ai-remote-crowdstrike-1139602
+
+- **Regional Sales Manager, Public Sector (Transport)** (RemoteOK, mifanaraka amin'ny "website")
+  https://remoteOK.com/remote-jobs/remote-regional-sales-manager-public-sector-transport-crowdstrike-1139590
